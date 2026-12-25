@@ -1,0 +1,7 @@
+secrets.h
+.env
+*.db
+*.log
+__pycache__/
+.venv/
+.DS_Store
