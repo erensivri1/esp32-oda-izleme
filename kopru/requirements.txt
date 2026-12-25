@@ -1,0 +1,5 @@
+paho-mqtt==2.2.0
+requests==2.34.2
+python-dotenv==1.2.4
+ollama==0.6.3
+pydantic==2.14.3
